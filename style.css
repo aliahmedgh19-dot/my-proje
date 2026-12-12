@@ -1,0 +1,28 @@
+#lo{
+background: linear-gradient(135deg,#102d59,#2456A0,#3978c8);
+}
+#gh{
+    background: linear-gradient(120deg, #e91e63,#9c27b0,#64B5f6,#009688);
+}
+#p{
+    background-color: #e91e63;
+    border-radius: 40%;
+    border: #e91e63 solid 10px;
+}
+#g{
+     background-color: rgb(134, 134, 13);
+    border-radius: 40%;
+    border: rgb(128, 128, 13) solid 10px;
+}
+#t{
+    background-color: #069c8de3;
+     border-radius: 40%;
+     
+    border: #069c8de3 solid 10px;
+}
+#r{
+      background-color: rgb(45, 45, 146);
+     border-radius: 40%;
+     
+    border: rgb(45, 45, 185) solid 10px;
+}
